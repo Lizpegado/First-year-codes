@@ -4,6 +4,7 @@ int main()
 {
     char s1[25]="Hello";
     char s2[25]="World";
+
     
     printf("The length of the string is %lu",strlen(s1));
     printf("\nThe length of the string is %lu",strlen(s2));
@@ -17,3 +18,6 @@ int main()
     return 0; 
 
 } 
+    
+
+
